@@ -1,8 +1,7 @@
 suppose I want to manage book information ( insert, update , delete,view) in a application. Write me a BDD test feature and step definition sample 
-ChatGPT
-Certainly! Here's an example of a BDD test feature and step definition for managing book information (insert, update, delete, view) in an application:
+---
 
-Feature: Book Management
+```Feature: Book Management
 As a librarian
 I want to manage book information
 So that I can keep track of the library's collection
@@ -38,6 +37,7 @@ When I search for the book with the title "Harry Potter"
 Then I should see the following book details:
 | Title | Author | ISBN |
 | Harry Potter | J.K. Rowling | 9780545010221 |
+```
 
 The corresponding step definitions for the above feature could be:
 
