@@ -41,6 +41,8 @@ Then I should see the following book details:
 
 The corresponding step definitions for the above feature could be:
 
+```
+
 Given("I am on the book management page", () => {
 // Code to navigate to the book management page
 });
@@ -83,6 +85,6 @@ Then("the book with the title {string} should be removed from the book list", (t
 
 Then("I should see the following book details:", (dataTable) => {
 // Code to verify that the displayed book details match the ones in the DataTable
-});
+}); ```
 
 Again, please note that these step definitions are placeholders, and you'll need to implement them based on your specific testing framework and programming language. They provide a mapping between the steps in the feature file and the actual code that executes the corresponding actions and assertions in your application.
